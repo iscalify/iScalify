@@ -165,7 +165,7 @@ button {
   font-weight: 900;
   color: var(--white);
   letter-spacing: 0.04em;
-  text-transform: uppercase;
+  text-transform: none;
   background: linear-gradient(135deg, var(--white) 40%, var(--accent-light));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -518,6 +518,7 @@ button {
 }
 
 .hero-headline {
+  overflow-wrap: break-word;
   font-family: var(--font-display);
   font-size: clamp(5rem, 10vw, 12rem);
   font-weight: 900;
@@ -1397,7 +1398,7 @@ footer {
   font-family: var(--font-display);
   font-size: 2rem;
   font-weight: 900;
-  text-transform: uppercase;
+  text-transform: none;
   background: linear-gradient(135deg, var(--white), var(--accent-light));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -2235,4 +2236,27 @@ footer {
   text-decoration: underline;
   text-underline-offset: 3px;
   white-space: nowrap;
+}
+
+.growth-paths { background: var(--white); color: var(--black); padding: clamp(48px, 7vw, 100px) 0; }
+.growth-paths .bold-heading { font-size: clamp(2.6rem, 5vw, 5.5rem); }
+.growth-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 32px; margin: 32px 0; }
+.growth-grid article { border-top: 2px solid var(--black); padding-top: 18px; }
+.growth-grid h3 { font: 700 clamp(1.8rem, 3vw, 3rem)/1.1 var(--font-display); }
+.growth-grid p, .agency-path { line-height: 1.65; margin: 14px 0; }
+.growth-paths a { text-decoration: underline; text-underline-offset: .18em; }
+@media (min-width: 901px) and (max-width: 1200px) { .nav-links { gap: 16px; } }
+
+/* Keep animated sections inside their viewport while they enter. */
+.bold-section { overflow-x: clip; }
+.bold-split > *, .service-detail .sd-hero-grid > * { min-width: 0; }
+.results-process { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 600px) {
+  .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .stat-item { padding: 18px 8px; }
+  .stat-number { font-size: clamp(2rem, 9vw, 3rem); }
+  .results-process { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 480px) {
+  .results-metrics { grid-template-columns: minmax(0, 1fr) !important; }
 }
