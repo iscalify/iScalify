@@ -1,7 +1,7 @@
-# iScalify GA4 and lead conversion tracking
+# Iscalify GA4 and lead conversion tracking
 
 ## Installation status
-- Google tag identifier provided by iScalify: **G-W53H59HNGS**
+- Google tag identifier provided by Iscalify: **G-W53H59HNGS**
 - Google tag source: `https://www.googletagmanager.com/gtm.js?id=G-W53H59HNGS`, using Google's current Google tag loader format for a G- identifier (not a GTM- container)
 - Consent mode: **basic opt-in** — the Google tag is not requested and no GA4 events are queued until analytics consent is granted
 - Analytics preference is stored locally under `iscalify_analytics_consent_v1`
@@ -20,7 +20,7 @@
 
 Event properties are limited to page_path, lead_source, contact_method, booking_platform.
 
-With JavaScript enabled, failed submissions keep the entered details and offer retry or email. Without JavaScript the form uses a native POST. The on-site lead event fires only after a confirmed AJAX success. Agency enquiries use the agency_contact_form source.
+The form's native fallback navigates away to FormSubmit if AJAX fails. Because this site cannot confirm completion in that fallback, it intentionally does not trigger generate_lead.
 
 ## Validation checklist
 1. Visit a fresh browser session, without prior consent. Verify **no request** to googletagmanager.com/gtm.js or GA4 collect endpoints before accepting.

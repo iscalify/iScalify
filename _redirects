@@ -22,14 +22,8 @@ http://iscalify.com/* https://iscalify.com/:splat 301!
 /services/service-business-lead-generation /services/service-business-lead-generation.html 200
 /services/ecommerce-performance-marketing /services/ecommerce-performance-marketing.html 200
 /industries/hvac-google-ads /industries/hvac-google-ads.html 200
-/services/local-seo /services/local-seo.html 200
-/white-label/ppc-management /white-label/ppc-management.html 200
-/white-label /white-label.html 200
 /case-studies   /case-studies.html  200
-/results        /services/local-seo /services/local-seo.html 200
-/white-label/ppc-management /white-label/ppc-management.html 200
-/white-label /white-label.html 200
-/case-studies       301
+/results        /case-studies       301
 /contact/       /contact.html       200
 /contact        /contact.html       200
 /blog.html /blogs 301!
