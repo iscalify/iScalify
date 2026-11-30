@@ -1,0 +1,452 @@
+{
+  "articles": [
+    {
+      "slug": "hvac-google-ads-budget",
+      "title": "How to Set a Google Ads Budget for Your HVAC Company",
+      "seo_title": "How to Set an HVAC Google Ads Budget | iScalify",
+      "description": "Build an HVAC Google Ads budget around qualified calls, booked jobs and gross profit. Use a worked example to set a starting budget for your market.",
+      "category": "HVAC advertising",
+      "markets": [
+        "United States"
+      ],
+      "published": "2026-12-01",
+      "modified": "2026-12-01",
+      "image": "/assets/blog/qualified-leads-customer-acquisition-cost.webp",
+      "image_alt": "Illustration of customer tokens passing through a qualification filter beside a calculator",
+      "summary": "Build an HVAC Google Ads budget around qualified calls, booked jobs and gross profit. Use a worked example to set a starting budget for your market.",
+      "key_takeaways": [
+        "Calculate an allowable cost per qualified inquiry from job margin and the completed-job rate",
+        "Track urgent repairs and planned replacements separately"
+      ],
+      "body_html": "<p>Start with how much a completed job contributes to your business. A budget built around the cost of a click tells you how much traffic you can buy. A budget built around gross profit, booking rates, and technician capacity tells you how much work you can afford to win.</p>\n<h2>Work back from a completed job</h2>\n<p>Suppose a completed repair brings in US$400 in gross profit before marketing. You’re comfortable putting US$100 of that toward ad spend. If one in four qualified inquiries turns into a completed repair, your starting target is US$25 per qualified inquiry. If you want 12 completed repairs at those rates, plan for about 48 qualified inquiries and US$1,200 in ad spend. These numbers illustrate the calculation. Use your own margins, close rates, and capacity before setting a budget.</p>\n<h2>Give repairs and installations their own targets</h2>\n<p>Repairs and replacements can differ in gross profit and sales cycle. A repair may be dispatched today, while an installation may need an estimate and follow-up. Report the two separately and give each an acquisition target that matches its economics. Allocate more budget to a service when you have capacity and the numbers support it.</p>\n<h2>Review results with the dispatch team</h2>\n<p>Tag each inquiry as qualified, outside the service area, wrong service, or missed. Follow qualified inquiries through to booked and completed work. If expensive calls are frequently unanswered, fix coverage before increasing spend. If the calls are answered but repeatedly come from areas you can’t serve, review which search terms and locations are producing them.</p>\n<p><strong>Next step.</strong> Bring a month of job values, answered calls, and booked jobs to a strategy call so we can work through a starting campaign budget. <a href=\"/industries/hvac-google-ads\">Explore Google Ads management for HVAC companies</a> · <a href=\"https://calendly.com/iscalify/iscalify\">Book a strategy call</a></p>",
+      "faq": [
+        {
+          "question": "How much more could I bid for a replacement job?",
+          "answer": "Work out allowable ad spend per completed replacement using its own margin. Then multiply by the share of replacement inquiries you actually close. Compare the resulting target with repair inquiries before adjusting bids."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Open the HVAC campaign planning guide",
+          "url": "/industries/hvac-google-ads"
+        }
+      ],
+      "related_slugs": [
+        "hvac-google-ads-negative-keywords",
+        "google-ads-home-services-usa"
+      ],
+      "service_links": [
+        {
+          "label": "Google Ads management for HVAC companies",
+          "href": "/industries/hvac-google-ads"
+        }
+      ]
+    },
+    {
+      "slug": "hvac-google-ads-negative-keywords",
+      "title": "Negative Keywords for HVAC Google Ads Campaigns",
+      "seo_title": "HVAC Google Ads Negative Keywords | iScalify",
+      "description": "Use HVAC negative keyword examples and a weekly search-term review to reduce irrelevant clicks while protecting repair and installation inquiries.",
+      "category": "HVAC advertising",
+      "markets": [
+        "United States"
+      ],
+      "published": "2026-12-01",
+      "modified": "2026-12-01",
+      "image": "/assets/blog/google-ads-home-services-usa.webp",
+      "image_alt": "Illustration of a homeowner, a house and a tradesperson inside a search lens",
+      "summary": "Use HVAC negative keyword examples and a weekly search-term review to reduce irrelevant clicks while protecting repair and installation inquiries.",
+      "key_takeaways": [
+        "Start with irrelevant search terms that actually spent money",
+        "Check possible exclusions against words used by paying customers"
+      ],
+      "body_html": "<p>An HVAC search campaign can pick up queries from homeowners, job seekers, students, and people shopping for parts. Review your actual search terms alongside the jobs you take. A good negative list follows your business model and leaves room for the searches your best customers use.</p>\n<h2>Start with searches your business can’t serve</h2>\n<ul><li><strong>Hiring and training.</strong> Review terms such as “HVAC apprenticeship” and “EPA certification practice test” if you only advertise customer services.</li><li><strong>Parts and DIY.</strong> Consider “capacitor wiring diagram” and “wholesale furnace parts” if you provide an installed service and don’t sell parts separately.</li><li><strong>Equipment or services you exclude.</strong> Review “portable AC repair” if your team only works on central systems. Use a narrow exclusion that preserves relevant central air searches.</li><li><strong>Location mismatches.</strong> If a town repeatedly drives irrelevant searches, review the search terms and location settings before choosing an exclusion.</li></ul>\n<h2>Protect valuable searches before applying a list</h2>\n<p>Check every exclusion against a handful of good customer queries. For example, a broad exclusion around the word “free” may conflict with an installation offer that includes a free estimate. Choose the narrowest exclusion that addresses what you actually saw. Apply it where the mismatch occurs, since a term unsuitable for repairs may still make sense for maintenance or replacements.</p>\n<h2>Set a weekly review routine</h2>\n<p>Sort search terms by spend. Compare the biggest ones with call notes and booked jobs. Record what you added, where you applied it, and the reason. At the next review, compare qualified call volume and acquisition cost alongside the amount of irrelevant traffic. Give low-volume changes time to accumulate evidence before drawing conclusions. <a href=\"https://support.google.com/google-ads/answer/9701952\">Google Ads negative keyword troubleshooting</a></p>\n<p><strong>Next step.</strong> Bring your recent search terms and a list of the jobs you want. <a href=\"/contact\">Request an HVAC campaign review</a> · <a href=\"/industries/hvac-google-ads\">HVAC Google Ads management</a></p>",
+      "faq": [
+        {
+          "question": "Should I copy a negative keyword list from another contractor?",
+          "answer": "Use it as a source of ideas. Check each term against your services, offers and past enquiries. One contractor may sell parts or recruit apprentices while another only books repair visits."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Read the US home-service advertising guide",
+          "url": "/blogs/google-ads-home-services-usa"
+        }
+      ],
+      "related_slugs": [
+        "hvac-google-ads-budget",
+        "google-ads-home-services-usa"
+      ],
+      "service_links": [
+        {
+          "label": "Google Ads management for HVAC companies",
+          "href": "/industries/hvac-google-ads"
+        }
+      ]
+    },
+    {
+      "slug": "expand-google-ads-second-city-canada",
+      "title": "When to Expand Your Google Ads to a Second City in Canada",
+      "seo_title": "How to Expand Google Ads to a Second City | iScalify",
+      "description": "Decide whether your Canadian home-service business is ready to advertise in another city and test one service before expanding the full budget.",
+      "category": "Service-area advertising",
+      "markets": [
+        "Canada"
+      ],
+      "published": "2026-12-01",
+      "modified": "2026-12-01",
+      "image": "/assets/blog/lead-generation-service-businesses-canada.webp",
+      "image_alt": "Illustration of a consultation desk with two chairs, a phone message and an appointment calendar",
+      "summary": "Decide whether your Canadian home-service business is ready to advertise in another city and test one service before expanding the full budget.",
+      "key_takeaways": [
+        "Choose one deliverable service and a city your team can realistically cover",
+        "Cost travel time and closed quotes into the decision to expand"
+      ],
+      "body_html": "<p>Adding a city to a Google Ads campaign is easy. Serving the extra work profitably takes more planning. Before expanding, check whether your team can give customers in the new city the same response time and service you promise in your existing market.</p>\n<h2>Decide which work is worth the drive</h2>\n<p>A plumbing company expanding from Calgary into Airdrie might have capacity for booked installations there while keeping urgent callouts closer to its base. Review drive time, dispatch hours, technician availability, and how far you can send someone for a quote. Look at recent enquiries from the proposed city if you have them. They may show which job types people already request and why your team accepted or declined the work.</p>\n<h2>Give the pilot its own budget and message</h2>\n<p>Start with a single service you know how to price and deliver. If you need a distinct budget, use a separate campaign so you can see and control what the pilot spends. Check the location targeting setting, show the actual coverage on the landing page, and tell callers when you can reach them. Keep the original campaign’s results visible while testing the expansion. <a href=\"https://support.google.com/google-ads/answer/1722038\">Google Ads location options</a></p>\n<h2>Review booked work and travel together</h2>\n<p>Decide before launch what would justify continued spend. Review calls, qualified enquiries, jobs won, and time spent travelling. If leads are relevant but jobs rarely book, find out whether the issue is availability, quote response, or a poor fit between service and area. Small tests can be noisy, so record the underlying enquiries and revisit the economics once the quote cycle has had time to close.</p>\n<p><strong>Next step.</strong> Pick the service, the city, and the number of additional jobs your team can handle before you plan the budget. <a href=\"/markets/canada\">Marketing for Canadian service businesses</a> · <a href=\"/blogs/lead-generation-service-businesses-canada\">Read the Canadian lead generation guide</a> · <a href=\"/contact\">Discuss your expansion plan</a></p>",
+      "faq": [
+        {
+          "question": "What if new-city enquiries look profitable before installations close?",
+          "answer": "Mark the quotes as open and revisit the same group once their usual decision window has passed. Count completed jobs and travel costs before expanding the pilot."
+        }
+      ],
+      "sources": [
+        {
+          "label": "See the Canadian lead generation guide",
+          "url": "/blogs/lead-generation-service-businesses-canada"
+        }
+      ],
+      "related_slugs": [
+        "google-ads-call-tracking-auto-repair-canada",
+        "lead-generation-service-businesses-canada"
+      ],
+      "service_links": [
+        {
+          "label": "Canadian service-business marketing",
+          "href": "/markets/canada"
+        },
+        {
+          "label": "Google Ads management",
+          "href": "/services/google-ads"
+        }
+      ]
+    },
+    {
+      "slug": "google-ads-call-tracking-auto-repair-canada",
+      "title": "Google Ads Call Tracking for Canadian Auto Repair and Tire Shops",
+      "seo_title": "Google Ads Call Tracking for Auto Repair Shops | iScalify",
+      "description": "Learn how Canadian auto repair and tire shops can track ad calls, identify qualified enquiries and measure the cost of booked appointments.",
+      "category": "Call tracking",
+      "markets": [
+        "Canada"
+      ],
+      "published": "2026-12-01",
+      "modified": "2026-12-01",
+      "image": "/assets/blog/service-business-leads-not-converting.webp",
+      "image_alt": "Illustration of a phone, a message bubble and a booking calendar with a broken connection",
+      "summary": "Learn how Canadian auto repair and tire shops can track ad calls, identify qualified enquiries and measure the cost of booked appointments.",
+      "key_takeaways": [
+        "Cross-check ad calls against the front desk’s booking records",
+        "Report spend per recorded call and per attributable appointment"
+      ],
+      "body_html": "<p>A tire shop can get busy phone lines and still have empty service bays. Price checks, parts enquiries, missed calls, and booked appointments all look like calls in a basic count. Set up reporting so you can tell how many callers asked for work you do and how many reserved a slot.</p>\n<h2>Map the ways customers call</h2>\n<p>List where the phone number appears, including ad call assets, the website header, and service pages. Map which of those calls your team can attribute to Google Ads. Where eligible, Google Ads call reporting uses Google forwarding numbers and can provide details such as duration. A call-duration threshold can help filter very short calls, but the person at the desk should still record the outcome. <a href=\"https://support.google.com/google-ads/answer/2454052\">Google Ads call reporting</a></p>\n<h2>Use labels the front desk can apply quickly</h2>\n<p>Keep your labels simple enough to use during the first tire-change rush of the season. Try missed, wrong service, price enquiry, qualified callback, and booked. Add the service category, such as seasonal tire change, alignment, or general repair. Call back missed callers promptly and record their final outcome against the original enquiry so you can identify duplicates.</p>\n<h2>Calculate the two numbers you need</h2>\n<p>Suppose an example campaign spends C$500, receives 50 tracked calls, and generates 10 booked appointments. Cost per tracked call is C$10. Cost per booked appointment is C$50 when the bookings can be attributed to the same spend and period. Keep both figures in the report. If traffic rises during the rush, compare bookings and available bays before deciding whether to increase spend.</p>\n<p><strong>Next step.</strong> Bring your latest call report and a week of booking records to identify what’s already measurable. <a href=\"/services/google-ads\">Google Ads management</a> · <a href=\"/markets/canada\">Canadian service-business marketing</a> · <a href=\"/services/service-business-lead-generation\">Lead generation and call tracking for service businesses</a> · <a href=\"/contact\">Discuss your call tracking</a></p>",
+      "faq": [
+        {
+          "question": "How should repeat calls from one customer appear in my report?",
+          "answer": "Include each tracked call in the call count. Match repeat calls to the original enquiry when you count unique customers and bookings, and label each denominator."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Check Google Ads call reporting",
+          "url": "https://support.google.com/google-ads/answer/2454052"
+        }
+      ],
+      "related_slugs": [
+        "expand-google-ads-second-city-canada",
+        "lead-generation-service-businesses-canada"
+      ],
+      "service_links": [
+        {
+          "label": "Canadian service-business marketing",
+          "href": "/markets/canada"
+        },
+        {
+          "label": "Lead generation for service businesses",
+          "href": "/services/service-business-lead-generation"
+        }
+      ]
+    },
+    {
+      "slug": "google-ads-garage-door-installers-australia",
+      "title": "Google Ads for Australian Garage Door Installers",
+      "seo_title": "Google Ads for Garage Door Installers in Australia | iScalify",
+      "description": "Plan a Google Ads campaign for an Australian garage door business around urgent repairs, installation quotes, suburb coverage and booked jobs.",
+      "category": "Google Ads",
+      "markets": [
+        "Australia"
+      ],
+      "published": "2026-12-01",
+      "modified": "2026-12-01",
+      "image": "/assets/blog/google-ads-trades-australia.webp",
+      "image_alt": "Illustration of a trades tool bag beside a home and a large search lens",
+      "summary": "Plan a Google Ads campaign for an Australian garage door business around urgent repairs, installation quotes, suburb coverage and booked jobs.",
+      "key_takeaways": [
+        "Give urgent repairs a call route and new installations a quote route",
+        "Compare quote wins and repair bookings separately"
+      ],
+      "body_html": "<p>Someone with a stuck roller door has a different need from a homeowner planning a new double garage door. Build separate journeys for these searches so each customer can reach the right person and get a clear next step.</p>\n<h2>Give each type of job a clear campaign path</h2>\n<p>Repair searches can lead to a page with supported door types, your actual attendance hours, and a clear tap-to-call button. Installation searches can lead to a quote form that asks for the suburb, opening size if known, and whether the job is a replacement or a new build. Make photos optional at the first step so prospects can enquire while they’re away from home. Request photos after the enquiry if they help you quote or book a measure-up.</p>\n<h2>Advertise within practical service areas</h2>\n<p>List suburbs your technicians can service profitably and which jobs you’ll travel farther to take. You may cover a wider area for installations than for same-day repairs. Decide whether calls from outer suburbs are valuable and use job records to check. When configuring Google Ads, review its advanced location options and choose the setting that matches the customers you intend to reach. <a href=\"https://support.google.com/google-ads/answer/1722038\">Google Ads location options</a></p>\n<h2>Measure what happens after each enquiry</h2>\n<p>For repairs, record answered calls and jobs booked. For installations, record enquiries, site visits booked, quotes issued, and quotes won. Read results by job type. If quotes are being booked but few inspections happen, check appointment confirmation and availability before changing campaign targeting. If repair calls mainly arrive at times nobody answers, make sure call handling matches the hours you advertise.</p>\n<p><strong>Next step.</strong> List the door jobs you’d like more of and the suburbs you can cover this week. <a href=\"/blogs/google-ads-trades-australia\">Read the Google Ads guide for Australian trades</a> · <a href=\"/contact\">Discuss a campaign for your service area</a></p>",
+      "faq": [
+        {
+          "question": "What should an installation enquiry form ask for?",
+          "answer": "Start with contact details, suburb and whether the customer needs a new installation or replacement. Ask for a photo or opening dimensions when they help your team prepare the quote."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Read the Australian trades campaign guide",
+          "url": "/blogs/google-ads-trades-australia"
+        }
+      ],
+      "related_slugs": [
+        "suburb-pages-for-australian-tradies",
+        "google-ads-trades-australia"
+      ],
+      "service_links": [
+        {
+          "label": "Marketing for Australian service businesses",
+          "href": "/markets/australia"
+        },
+        {
+          "label": "Google Ads management",
+          "href": "/services/google-ads"
+        }
+      ]
+    },
+    {
+      "slug": "suburb-pages-for-australian-tradies",
+      "title": "How Australian Tradies Can Build Useful Suburb Pages",
+      "seo_title": "Suburb Pages for Australian Tradies | iScalify",
+      "description": "Decide which suburbs deserve their own page and what to include so customers can check your coverage, understand the service and request a quote.",
+      "category": "Local SEO",
+      "markets": [
+        "Australia"
+      ],
+      "published": "2026-12-01",
+      "modified": "2026-12-01",
+      "image": "/assets/blog/service-business-landing-pages.webp",
+      "image_alt": "Illustration of desktop and mobile service pages leading to an appointment calendar",
+      "summary": "Decide which suburbs deserve their own page and what to include so customers can check your coverage, understand the service and request a quote.",
+      "key_takeaways": [
+        "Use job records to choose suburbs where customers need distinct information",
+        "Publish the actual coverage, booking steps and local work examples"
+      ],
+      "body_html": "<p>A plumber in Greater Sydney may serve the Inner West and parts of the Lower North Shore, but the same team might handle different jobs across those areas. A useful suburb page helps someone answer three questions quickly. Can this business come to my address, can it handle my job, and how do I book or get a quote?</p>\n<h2>Choose suburbs where you can add useful detail</h2>\n<p>Start with three months of completed jobs and enquiries. Look for areas where you regularly take on work and where the booking process, service mix, or operating hours give you something specific to say. If several neighbouring suburbs receive the same service and you have little distinct information for each, group them on one coverage page. Give that page a clear list of suburbs and an easy way to confirm an address.</p>\n<h2>Show how the job works in that area</h2>\n<p>Take an electrician serving an apartment-heavy suburb. The page could explain which jobs the team handles, what building access information helps them quote, and whether the customer should speak to a strata manager first. Include a real local job example or a photo if you have permission. A brief description of what the team found and how it resolved the job is more useful than a long list of nearby suburbs.</p>\n<h2>Connect each page to a real booking route</h2>\n<p>Link to the relevant service page for pricing factors and project details. Put the quote or call button near the coverage information. Keep your website’s coverage consistent with the areas your team actually serves and list genuine service areas in your Google Business Profile. <a href=\"https://support.google.com/business/answer/9157481\">Google’s service-area guidance</a></p>\n<p><strong>Next step.</strong> Pick one suburb where you already win jobs and draft the page from a real enquiry. <a href=\"/markets/australia\">Marketing for Australian service businesses</a> · <a href=\"/contact\">Discuss your local search strategy</a></p>",
+      "faq": [
+        {
+          "question": "Does every suburb I serve need a separate page?",
+          "answer": "A shared coverage page works for neighbouring suburbs when your services and booking arrangements are the same. Create a separate page when you can answer distinct customer questions."
+        }
+      ],
+      "sources": [
+        {
+          "label": "See Google’s service-area guidance",
+          "url": "https://support.google.com/business/answer/9157481"
+        }
+      ],
+      "related_slugs": [
+        "google-ads-garage-door-installers-australia",
+        "google-ads-trades-australia"
+      ],
+      "service_links": [
+        {
+          "label": "SEO services",
+          "href": "/services#seo"
+        },
+        {
+          "label": "Marketing for Australian service businesses",
+          "href": "/markets/australia"
+        }
+      ]
+    },
+    {
+      "slug": "google-business-profile-audit-uk-trades",
+      "title": "A Google Business Profile Audit for UK Trades",
+      "seo_title": "Google Business Profile Audit for UK Trades | iScalify",
+      "description": "Audit your trade business’s Google profile for correct categories, coverage, hours, photos and enquiry links before investing more in local SEO.",
+      "category": "Local SEO",
+      "markets": [
+        "United Kingdom"
+      ],
+      "published": "2026-12-01",
+      "modified": "2026-12-01",
+      "image": "/assets/blog/local-seo-service-businesses-uk.webp",
+      "image_alt": "Illustration of brick service shops on a folded street map beneath a lavender location pin",
+      "summary": "Audit your trade business’s Google profile for correct categories, coverage, hours, photos and enquiry links before investing more in local SEO.",
+      "key_takeaways": [
+        "Check the public listing from a customer’s phone",
+        "Test the website, phone number and service-area details against your real operation"
+      ],
+      "body_html": "<p>Before spending more on local SEO, check whether your Google Business Profile helps someone work out what you do and how to contact you. Open the public listing on a phone and go through the same steps a customer would take when looking for a tradesperson.</p>\n<h2>Check the information that determines whether you’re a fit</h2>\n<p>Use the real business name and choose the most specific accurate primary category available. A business specialising in boiler repairs should make that service easy to spot. Review the main phone number, website, opening times, and any holiday changes. For a service-area business that travels to customers and doesn’t receive them at its address, follow Google’s guidance on hiding the address and listing the areas served. <a href=\"https://support.google.com/business/answer/9157481\">Google’s service-area guidance</a></p>\n<h2>Follow the website and call links</h2>\n<p>Tap the website link and check that the destination loads well on mobile and explains what you offer. Test the call link against the number at your reception or on-call desk. If you advertise emergency availability, check whether calls are actually answered at those times. Add recent project photos that show the kind of work you want to attract, with the customer’s permission where appropriate.</p>\n<h2>Review the profile against recent enquiries</h2>\n<p>Ask the person answering calls what customers often misunderstand. Questions like “Do you cover my postcode?” or “Do you repair this type of boiler?” point to gaps in the profile or on the linked website. Fix the most common gap first. Google describes relevance, distance, and prominence as the main factors in local ranking. Keep a log of changes and monitor enquiries from your real coverage area. <a href=\"https://support.google.com/business/answer/7091\">Google’s local ranking guidance</a></p>\n<p><strong>Next step.</strong> Run the checklist on your listing and record the three corrections that would make it easier to book. <a href=\"/blogs/local-seo-service-businesses-uk\">Read the UK local SEO guide</a> · <a href=\"/contact\">Request a local SEO review</a></p>",
+      "faq": [
+        {
+          "question": "What should I check first if the profile gets calls outside my area?",
+          "answer": "Review the coverage shown on the profile and its linked website. Ask recent callers which location or service wording led them to think you could attend."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Check Google’s local ranking guidance",
+          "url": "https://support.google.com/business/answer/7091"
+        }
+      ],
+      "related_slugs": [
+        "track-local-seo-enquiries-uk",
+        "local-seo-service-businesses-uk"
+      ],
+      "service_links": [
+        {
+          "label": "SEO services",
+          "href": "/services#seo"
+        },
+        {
+          "label": "UK service-business marketing",
+          "href": "/markets/united-kingdom"
+        }
+      ]
+    },
+    {
+      "slug": "track-local-seo-enquiries-uk",
+      "title": "How UK Service Businesses Can Track Enquiries From Local SEO",
+      "seo_title": "How to Track Local SEO Enquiries in the UK | iScalify",
+      "description": "Follow calls and forms from local Google searches through to quotes and booked work with a simple enquiry tracking system for UK businesses.",
+      "category": "Lead measurement",
+      "markets": [
+        "United Kingdom"
+      ],
+      "published": "2026-12-01",
+      "modified": "2026-12-01",
+      "image": "/assets/blog/qualified-leads-customer-acquisition-cost.webp",
+      "image_alt": "Illustration of customer tokens passing through a qualification filter beside a calculator",
+      "summary": "Follow calls and forms from local Google searches through to quotes and booked work with a simple enquiry tracking system for UK businesses.",
+      "key_takeaways": [
+        "Keep one record per enquiry, including its known source and outcome",
+        "Reconcile completed forms and answered calls with your booking records"
+      ],
+      "body_html": "<p>Local search reports can tell you when someone clicked a button. Your business records tell you whether they reached your team, asked for work you do, and accepted a quote. Combine those two views so you can see which services and areas generate worthwhile enquiries.</p>\n<h2>Start with a record for each genuine enquiry</h2>\n<p>A small team can start with a spreadsheet or its existing booking system. Record the date, source if known, requested service, postcode or service area, and current status. Useful statuses include new, qualified, quote issued, booked, and lost. If someone calls after sending a form, link the interactions to the same enquiry when you can identify them. Mark the source as unknown when there isn’t enough evidence.</p>\n<h2>Measure clicks and completed actions separately</h2>\n<p>Track completed forms separately from call-button clicks in your website analytics. A call-button click indicates someone tapped to call. Use call records or your enquiry log to confirm an answered call, and use your booking system to confirm a job. If you add campaign tags to the website link on your Google Business Profile, test that visits from it appear as expected and use a consistent label in your reporting.</p>\n<h2>Compare which work comes in</h2>\n<p>Imagine a roofing firm sees more organic visits after improving a roof-repair page. Over the next month it records 12 enquiries tied to the page, 7 within its coverage area, and 3 booked inspections. Those figures are illustrative. In your own records, compare changes in qualified enquiries and booked work alongside search visibility. If most requests come from outside your coverage area, clarify the postcodes you serve on the page.</p>\n<p><strong>Next step.</strong> Start with calls and form submissions for one priority service and reconcile them with your booking records each week. <a href=\"/markets/united-kingdom\">Marketing for UK service businesses</a> · <a href=\"/contact\">Discuss your enquiry tracking</a></p>",
+      "faq": [
+        {
+          "question": "What if I cannot identify the source of a telephone enquiry?",
+          "answer": "Leave the source unknown and keep the enquiry in your business totals. Only attribute it to local SEO when call records, a tracked form or reliable customer information supports the match."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Read the UK local SEO guide",
+          "url": "/blogs/local-seo-service-businesses-uk"
+        }
+      ],
+      "related_slugs": [
+        "google-business-profile-audit-uk-trades",
+        "local-seo-service-businesses-uk"
+      ],
+      "service_links": [
+        {
+          "label": "SEO services",
+          "href": "/services#seo"
+        },
+        {
+          "label": "UK service-business marketing",
+          "href": "/markets/united-kingdom"
+        },
+        {
+          "label": "Lead generation for service businesses",
+          "href": "/services/service-business-lead-generation"
+        }
+      ]
+    },
+    {
+      "slug": "white-label-ppc-onboarding-checklist",
+      "title": "A White Label PPC Onboarding Checklist for Agencies",
+      "seo_title": "White Label PPC Onboarding Checklist | iScalify",
+      "description": "Use this white label PPC onboarding checklist to agree on account access, approvals, tracking, reporting and handover before client campaigns start.",
+      "category": "White label PPC",
+      "markets": [
+        "International"
+      ],
+      "published": "2026-12-01",
+      "modified": "2026-12-01",
+      "image": "/assets/blog/choose-service-business-marketing-agency.webp",
+      "image_alt": "Illustration of two proposal checklists and a magnifying glass on a desk",
+      "summary": "Use this white label PPC onboarding checklist to agree on account access, approvals, tracking, reporting and handover before client campaigns start.",
+      "key_takeaways": [
+        "Name the decision-maker for budget, creative and urgent account changes",
+        "Document access and handover before launching the first campaign"
+      ],
+      "body_html": "<p>When an agency hands off PPC delivery, the first week sets the tone for the client relationship. Agree on who can change campaigns, who can approve more spend, and how results will be reported before handing over account access.</p>\n<h2>Agree the delivery scope and approval process</h2>\n<p>List the platforms, markets, and services included. Confirm who writes ad copy, who supplies creative assets, who approves the budget, and who owns landing-page changes. Set a point of contact for urgent issues such as disapproved ads or a form that stops working. Write down which decisions the delivery partner can make independently and which go to the agency for sign-off.</p>\n<h2>Set up account access and document the starting point</h2>\n<p>Specify who controls the ad account, billing, analytics, and conversion setup. Use platform account permissions. For Google Ads, document the manager relationship and verify who has administrative access, since linking a manager and granting it ownership are separate decisions. Capture the starting budgets, priority campaigns, conversion definitions, and recent results so the agency can explain what changed later. <a href=\"https://support.google.com/google-ads/answer/7456532\">Google Ads manager account ownership</a></p>\n<h2>Test the client reporting and handover</h2>\n<p>Send a sample report before launch and agree on which parts will be shown under the agency’s brand. Use a test action approved by the agency to check form or call reporting. Confirm who presents each report and how the agency gets files, access, and campaign notes if the engagement ends.</p>\n<p><strong>Next step.</strong> Send this checklist to your delivery partner and ask them to take you through a typical first week. <a href=\"/white-label\">White label marketing for agencies</a> · <a href=\"/contact\">Discuss white label PPC delivery</a></p>",
+      "faq": [
+        {
+          "question": "Who signs off on a change to client ad spend?",
+          "answer": "Name an approver before onboarding. Record the permitted budget range, how a change is authorised and who can pause campaigns when a client issue needs attention."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Check Google Ads manager account ownership",
+          "url": "https://support.google.com/google-ads/answer/7456532"
+        }
+      ],
+      "related_slugs": [
+        "white-label-ppc-reporting-template",
+        "choose-service-business-marketing-agency"
+      ],
+      "service_links": [
+        {
+          "label": "White label marketing for agencies",
+          "href": "/white-label"
+        }
+      ]
+    },
+    {
+      "slug": "white-label-ppc-reporting-template",
+      "title": "A White Label PPC Report Template Agencies Can Use With Clients",
+      "seo_title": "White Label PPC Reporting Template for Agencies | iScalify",
+      "description": "Structure a client-ready white label PPC report around spend, qualified leads, booked work and the decisions your agency needs to make next.",
+      "category": "White label PPC",
+      "markets": [
+        "International"
+      ],
+      "published": "2026-12-01",
+      "modified": "2026-12-01",
+      "image": "/assets/blog/google-ads-vs-meta-ads-service-businesses.webp",
+      "image_alt": "Illustration of search and social enquiry paths meeting at a booking calendar",
+      "summary": "Structure a client-ready white label PPC report around spend, qualified leads, booked work and the decisions your agency needs to make next.",
+      "key_takeaways": [
+        "Agree on the period, currency and definition of a qualified lead",
+        "Include one decision, an owner and a review date"
+      ],
+      "body_html": "<p>A client should finish a PPC report knowing what the campaigns spent, what they generated, and what the agency plans to do next. Use the same definitions each month so account managers can explain changes without translating different numbers from different platforms.</p>\n<h2>Use a one-page monthly summary</h2>\n<table><thead><tr><th>Include</th><th>What the client should see</th></tr></thead><tbody><tr><td>Period and scope</td><td>Date range, currency, relevant platforms, and comparison period</td></tr><tr><td>Spend and results</td><td>Ad spend, primary conversions, qualified leads or sales, and cost per agreed outcome</td></tr><tr><td>What changed</td><td>Budget, targeting, creative, or landing-page changes that help explain the results</td></tr><tr><td>Next decisions</td><td>What to test, what to adjust, and where the agency needs the client’s approval</td></tr></tbody></table>\n<h2>Show how platform events relate to business outcomes</h2>\n<p>For example, an agency might report US$800 in spend, 40 tracked enquiries, 16 qualified leads, and 8 booked appointments for a service client. The illustrative costs are US$20 per tracked enquiry, US$50 per qualified lead, and US$100 per booking. Give the source of each figure and state whether bookings are attributed through a CRM or matched manually. If qualification data is missing, leave the metric unavailable until the client can supply it.</p>\n<h2>End with one decision and an owner</h2>\n<p>A specific next step might be “Move an agreed share of spend to repair campaigns after the client confirms dispatch capacity.” Give it an owner and review date. Check that the agency branding and expected reporting period are consistent before sharing. Keep the underlying data accessible to the agency so its account team can answer follow-up questions.</p>\n<p><strong>Next step.</strong> Copy the four rows above into your next monthly report and use them to brief the delivery team. <a href=\"/white-label#scope\">White label PPC management</a> · <a href=\"/contact\">Discuss white label reporting</a></p>",
+      "faq": [
+        {
+          "question": "How do we report on booked work that closes next month?",
+          "answer": "Keep the first report’s confirmed totals, label the open enquiries and update that group in the next report. Document whether a booking is grouped by enquiry date or booking date."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Read the PPC onboarding checklist",
+          "url": "/blogs/white-label-ppc-onboarding-checklist"
+        }
+      ],
+      "related_slugs": [
+        "white-label-ppc-onboarding-checklist",
+        "qualified-leads-customer-acquisition-cost"
+      ],
+      "service_links": [
+        {
+          "label": "White label marketing for agencies",
+          "href": "/white-label"
+        }
+      ]
+    }
+  ]
+}

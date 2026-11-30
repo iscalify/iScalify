@@ -32,5 +32,6 @@ http://iscalify.com/* https://iscalify.com/:splat 301!
 /blog/d2c-brand-meta-ads-not-profitable.html /blogs/d2c-brand-meta-ads-not-profitable 301!
 /blog/lead-ads-vs-website-leads.html /blogs/lead-ads-vs-website-leads 301!
 /blog/* /blogs/:splat 301!
+/white-label /white-label.html 200
 /blogs /blogs.html 200
 /blogs/* /blogs/:splat.html 200
