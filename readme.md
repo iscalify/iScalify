@@ -4,7 +4,7 @@ Static website for Iscalify, deployed by Netlify from the repository root
 
 ## Blogs
 
-Article records live in `content/blogs-markets.json`, `content/blogs-growth.json`
+Article records live in `content/blogs-specialist.json`, `content/blogs-markets.json`, `content/blogs-growth.json`
 and `content/blogs-existing.json`. To rebuild the index and all article pages:
 
 ```sh
