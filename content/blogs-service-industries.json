@@ -1,0 +1,424 @@
+{
+  "articles": [
+    {
+      "slug": "med-spa-consultation-no-shows",
+      "title": "Which Med Spa Ads Bring Patients Who Show Up?",
+      "description": "Use your booking diary to compare cost per attended consultation and find where a promising campaign loses patients.",
+      "summary": "Use your booking diary to compare cost per attended consultation and find where a promising campaign loses patients.",
+      "category": "Paid advertising",
+      "markets": [
+        "United States"
+      ],
+      "published": "2026-12-11",
+      "modified": "2026-12-11",
+      "image": "/assets/blog/service-business-landing-pages.webp",
+      "image_alt": "Illustration of desktop and mobile service pages leading to an appointment calendar",
+      "key_takeaways": [
+        "Count visits by the week the enquiry arrived",
+        "Read the gap between booking and attendance",
+        "Run one front-desk experiment"
+      ],
+      "body_html": "<h2>Count visits by the week the enquiry arrived</h2><p>Give each new enquiry a booking reference. Reception records the date requested, the appointment offered and the outcome. Keep the first enquiry date when someone reschedules. Otherwise the campaign that filled the diary in May can look weak simply because its patients came in June. Keep clinical details in the clinic’s own system.</p><h2>Read the gap between booking and attendance</h2><p>Suppose a $900 campaign brings 18 bookings and nine attended consultations. It costs $50 to book someone and $100 to get someone through the door. Look at the nine missing visits individually. If six patients were offered appointments more than two weeks away, compare that group with patients offered a visit within three days. The figures suggest a scheduling question worth testing.</p><h2>Run one front-desk experiment</h2><p>For two weeks, offer the next two available slots during the first callback. Keep the campaign and available appointment hours steady. Compare attendance once both groups have had time to visit. If both groups fill but the practitioner has no treatment capacity, choose a different service before buying more consultations.</p>",
+      "faq": [
+        {
+          "question": "How do we count someone who reschedules?",
+          "answer": "Keep one enquiry reference and update the final attendance status. Count a completed consultation once."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Service Business Landing Pages That Attract Qualified Enquiries",
+          "url": "/blogs/service-business-landing-pages"
+        }
+      ],
+      "service_links": [
+        {
+          "href": "/services/meta-ads",
+          "label": "Explore Meta Ads management"
+        }
+      ],
+      "related_slugs": [
+        "aesthetic-clinic-first-visit-landing-page",
+        "service-business-landing-pages"
+      ]
+    },
+    {
+      "slug": "aesthetic-clinic-first-visit-landing-page",
+      "title": "What Should a US Aesthetic Clinic Put Above Its Booking Form?",
+      "description": "Help first-time visitors understand the consultation, fee and next available appointment before they request a callback.",
+      "summary": "Help first-time visitors understand the consultation, fee and next available appointment before they request a callback.",
+      "category": "Paid advertising",
+      "markets": [
+        "United States"
+      ],
+      "published": "2026-12-11",
+      "modified": "2026-12-11",
+      "image": "/assets/blog/service-business-landing-pages.webp",
+      "image_alt": "Illustration of desktop and mobile service pages leading to an appointment calendar",
+      "key_takeaways": [
+        "Start with the question reception answers most",
+        "Write the appointment as a real offer",
+        "Test the page using the receptionist’s diary"
+      ],
+      "body_html": "<h2>Start with the question reception answers most</h2><p>Review a week of enquiry notes. If people ask whether the appointment is a consultation or treatment, put that answer beside the button. A visitor who needs an evening appointment also needs to know which location has evening hours before completing a form.</p><h2>Write the appointment as a real offer</h2><p>For example, a clinic that actually charges $50 and credits it towards treatment could write “Book a first consultation at our Austin clinic. The $50 consultation fee is credited towards treatment if you proceed.” Add who conducts the appointment and how the clinic confirms the time. Use the clinic’s actual terms, including any limits on that credit.</p><h2>Test the page using the receptionist’s diary</h2><p>Send the same campaign traffic to each page version. Count enquiries, appointments accepted and visits attended by version. If a clearer fee reduces enquiries from 30 to 22 while attended visits hold at eight, the receptionist has eight fewer enquiries to handle for the same number of visits. Check this over more than one booking cycle before drawing conclusions.</p>",
+      "faq": [
+        {
+          "question": "Which fields belong on the first form?",
+          "answer": "Ask for a name, contact method and preferred callback time. Route clinical questions to the clinic’s intake process."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Service Business Landing Pages That Attract Qualified Enquiries",
+          "url": "/blogs/service-business-landing-pages"
+        }
+      ],
+      "service_links": [
+        {
+          "href": "/services/service-business-lead-generation",
+          "label": "Discuss lead generation for your service business"
+        }
+      ],
+      "related_slugs": [
+        "med-spa-consultation-no-shows",
+        "service-business-landing-pages"
+      ]
+    },
+    {
+      "slug": "implant-consultation-search-terms",
+      "title": "Which Dental Implant Searches Deserve Their Own Ad Group?",
+      "description": "Sort implant search terms by the question the practice can answer and the consultation the coordinator can book.",
+      "summary": "Sort implant search terms by the question the practice can answer and the consultation the coordinator can book.",
+      "category": "Paid advertising",
+      "markets": [
+        "United States"
+      ],
+      "published": "2026-12-11",
+      "modified": "2026-12-11",
+      "image": "/assets/blog/google-ads-vs-meta-ads-service-businesses.webp",
+      "image_alt": "Illustration of search and social enquiry paths meeting at a booking calendar",
+      "key_takeaways": [
+        "Have the coordinator classify actual searches",
+        "Give a separate group a reason to exist",
+        "Compare the cases that actually start"
+      ],
+      "body_html": "<h2>Have the coordinator classify actual searches</h2><p>Export a recent search-term report and have the treatment coordinator read it alongside the services the practice offers. A search for a single missing tooth and a search for full-arch options may warrant different explanations. A search for implant training belongs in a separate exclusion review if the practice offers no professional courses.</p><h2>Give a separate group a reason to exist</h2><p>Create a new group when there is a distinct consultation, a matching page and enough enquiries to evaluate it. A single-tooth page can explain the first assessment and how fees are quoted. A full-arch page can explain the consultation pathway and who follows up. Publish financing terms only when the practice has confirmed them.</p><h2>Compare the cases that actually start</h2><p>Suppose two groups each spend $600. One produces six attended consultations and two starts. The other produces three attended consultations and two starts. Their cost per attended visit differs, but both spent $300 per start. Check the treatment mix and how many cases are still considering a plan before moving budget.</p>",
+      "faq": [
+        {
+          "question": "Should we exclude every search containing “cost”?",
+          "answer": "Review the actual enquiries first. Someone comparing costs can still be ready to attend an assessment."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google Ads vs Meta Ads for Service Businesses",
+          "url": "/blogs/google-ads-vs-meta-ads-service-businesses"
+        }
+      ],
+      "service_links": [
+        {
+          "href": "/services/google-ads",
+          "label": "Explore Google Ads management"
+        }
+      ],
+      "related_slugs": [
+        "dental-implant-coordinator-follow-up",
+        "google-ads-vs-meta-ads-service-businesses"
+      ]
+    },
+    {
+      "slug": "dental-implant-coordinator-follow-up",
+      "title": "A Follow-Up Sheet for Dental Implant Consultations",
+      "description": "Trace enquiries from the first call to an attended consultation and an accepted plan using a small set of coordinator-owned fields.",
+      "summary": "Trace enquiries from the first call to an attended consultation and an accepted plan using a small set of coordinator-owned fields.",
+      "category": "Paid advertising",
+      "markets": [
+        "Canada"
+      ],
+      "published": "2026-12-11",
+      "modified": "2026-12-11",
+      "image": "/assets/blog/qualified-leads-customer-acquisition-cost.webp",
+      "image_alt": "Illustration of customer tokens passing through a qualification filter beside a calculator",
+      "key_takeaways": [
+        "Give each enquiry one owner",
+        "Separate a decision still open from a lost case",
+        "Price the work against mature enquiry groups"
+      ],
+      "body_html": "<h2>Give each enquiry one owner</h2><p>At first contact, assign a coordinator and record the enquiry date, source, next action and date due. Use a practice reference in marketing reports. The coordinator can report outcomes without exporting names, medical notes or treatment histories to an agency.</p><h2>Separate a decision still open from a lost case</h2><p>A patient who asks to call back next month needs a dated follow-up. A person who has declined further contact needs a closed status. At the weekly review, open the overdue actions first. Ten pending decisions with no follow-up date tell the owner more about a process gap than the total number of leads does.</p><h2>Price the work against mature enquiry groups</h2><p>Illustration in Canadian dollars: CA$1,800 spent in April brings 12 attended consultations. By June, three have started treatment and two still have a decision pending. Report CA$150 per attendance and CA$600 per start so far. Keep those two cases in April’s group when their status changes.</p>",
+      "faq": [
+        {
+          "question": "Who should update the sheet?",
+          "answer": "The coordinator records each outcome when it happens. The practice owner reviews overdue actions and shares aggregate totals with the agency."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Qualified Leads and Customer Acquisition Cost for Service Businesses",
+          "url": "/blogs/qualified-leads-customer-acquisition-cost"
+        }
+      ],
+      "service_links": [
+        {
+          "href": "/services/service-business-lead-generation",
+          "label": "Discuss lead generation for your service business"
+        }
+      ],
+      "related_slugs": [
+        "implant-consultation-search-terms",
+        "qualified-leads-customer-acquisition-cost"
+      ]
+    },
+    {
+      "slug": "hvac-google-ads-invoice-report",
+      "title": "How to Read an HVAC Google Ads Report Against Paid Invoices",
+      "description": "Follow a dispatch record from qualified call to paid invoice and separate repair revenue from the installation estimate pipeline.",
+      "summary": "Follow a dispatch record from qualified call to paid invoice and separate repair revenue from the installation estimate pipeline.",
+      "category": "Paid advertising",
+      "markets": [
+        "United States"
+      ],
+      "published": "2026-12-11",
+      "modified": "2026-12-11",
+      "image": "/assets/blog/google-ads-home-services-usa.webp",
+      "image_alt": "Illustration of a homeowner, a house and a tradesperson inside a search lens",
+      "key_takeaways": [
+        "Ask dispatch to define a qualified call",
+        "Reconcile repairs and estimates separately",
+        "Find the number worth acting on"
+      ],
+      "body_html": "<h2>Ask dispatch to define a qualified call</h2><p>Count one household requesting a service your crew offers inside its coverage area. Attach repeat calls about the same fault to the original job. Track warranty callbacks separately so a second truck roll does not become another acquired customer.</p><h2>Reconcile repairs and estimates separately</h2><p>In an illustrative month, $1,200 buys 20 qualified calls. Six become repair bookings and two become installation estimate visits. Spend per qualified call is $60. If five repairs are paid at $280 each, the repair invoices total $1,400. The sixth booking remains open. The two installation quotes contribute zero paid revenue at this point.</p><h2>Find the number worth acting on</h2><p>Join the dispatch reference to the invoice and look up whether the household has paid you before. Four new households and one returning customer could make up those five paid repairs. Record installation sales later against the original enquiry. Before expanding spend, subtract parts, direct labour and other job costs: invoice revenue alone cannot establish profit.</p>",
+      "faq": [
+        {
+          "question": "What should I send for an HVAC campaign review?",
+          "answer": "Share service territories, priority job types and anonymised totals for calls, repairs, estimates and paid jobs. The HVAC service page includes the sample report."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google Ads for Home Service Businesses in the US",
+          "url": "/blogs/google-ads-home-services-usa"
+        }
+      ],
+      "service_links": [
+        {
+          "href": "/industries/hvac-google-ads",
+          "label": "Request an HVAC campaign review"
+        }
+      ],
+      "related_slugs": [
+        "roofing-ads-estimate-radius",
+        "google-ads-home-services-usa"
+      ]
+    },
+    {
+      "slug": "roofing-ads-estimate-radius",
+      "title": "Where Should a Roofing Contractor Draw Its Estimate Radius?",
+      "description": "Compare two service areas using estimator travel time, completed roof inspections and signed jobs before expanding targeting.",
+      "summary": "Compare two service areas using estimator travel time, completed roof inspections and signed jobs before expanding targeting.",
+      "category": "Paid advertising",
+      "markets": [
+        "United States"
+      ],
+      "published": "2026-12-11",
+      "modified": "2026-12-11",
+      "image": "/assets/blog/google-ads-home-services-usa.webp",
+      "image_alt": "Illustration of a homeowner, a house and a tradesperson inside a search lens",
+      "key_takeaways": [
+        "Map the estimator’s week",
+        "Calculate time per signed job",
+        "Try a route change before changing the map"
+      ],
+      "body_html": "<h2>Map the estimator’s week</h2><p>List the last month’s estimate appointments by town, round-trip travel time, inspection completed and proposal signed. Separate a replacement quote from a minor leak inspection. A distant cluster served on one day can cost less to visit than scattered addresses at the edge of an apparently small radius.</p><h2>Calculate time per signed job</h2><p>Imagine the inner area generated 12 completed estimates, four signed jobs and six driving hours. The outer area generated eight completed estimates, one signed job and eight driving hours. That is 1.5 driving hours per signed job in the inner area versus eight in the outer area. Compare project size and gross margin before cutting a territory.</p><h2>Try a route change before changing the map</h2><p>Offer one estimate day each week in the outer towns and explain the schedule on the landing page. Compare completed visits per trip and signed proposals after the normal decision period. If applicants repeatedly require emergency service your crew cannot provide there, change the offer or remove those locations.</p>",
+      "faq": [
+        {
+          "question": "Should I use miles or drive time?",
+          "answer": "Use the travel measure dispatch can verify. Bridges, traffic and the time of day can make two equally distant towns very different to serve."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google Ads for Home Service Businesses in the US",
+          "url": "/blogs/google-ads-home-services-usa"
+        }
+      ],
+      "service_links": [
+        {
+          "href": "/services/google-ads",
+          "label": "Explore Google Ads management"
+        }
+      ],
+      "related_slugs": [
+        "hvac-google-ads-invoice-report",
+        "google-ads-home-services-usa"
+      ]
+    },
+    {
+      "slug": "solar-leads-site-survey-handoff",
+      "title": "Which Solar Enquiries Are Ready for a Site Survey?",
+      "description": "Give your Australian solar sales and installation teams a shared handoff before spending technician time on a visit.",
+      "summary": "Give your Australian solar sales and installation teams a shared handoff before spending technician time on a visit.",
+      "category": "Paid advertising",
+      "markets": [
+        "Australia"
+      ],
+      "published": "2026-12-11",
+      "modified": "2026-12-11",
+      "image": "/assets/blog/google-ads-trades-australia.webp",
+      "image_alt": "Illustration of a trades tool bag beside a home and a large search lens",
+      "key_takeaways": [
+        "Agree what the scheduler must know",
+        "Measure the handoff at the van",
+        "Return one decision to the campaign"
+      ],
+      "body_html": "<h2>Agree what the scheduler must know</h2><p>Start with postcode, property type, what the customer wants assessed and who can arrange access. Ask when the customer is available to speak. Give the sales team a route for technical questions that require an installer. Avoid promising system size, savings or suitability from the first enquiry.</p><h2>Measure the handoff at the van</h2><p>For example, AU$1,500 in advertising produces 30 enquiries, 12 scheduled surveys and eight completed visits. That works out to AU$50 per enquiry, AU$125 per scheduled survey and AU$187.50 per completed visit. Ask why four booked surveys failed: access, customer cancellation and installer rescheduling call for different changes.</p><h2>Return one decision to the campaign</h2><p>If unsuitable postcodes dominate, publish your actual coverage and check targeting. If eligible customers cancel because they expect a quote by email, explain what the survey covers and its duration when booking. Follow the surveyed group through proposal and acceptance before increasing the budget.</p>",
+      "faq": [
+        {
+          "question": "Should every enquiry go directly to an installer?",
+          "answer": "Let the scheduler resolve coverage and access first. Send technical suitability questions to the installer with the enquiry reference."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google Ads for Australian Trades With Dispatch in Mind",
+          "url": "/blogs/google-ads-trades-australia"
+        }
+      ],
+      "service_links": [
+        {
+          "href": "/services/service-business-lead-generation",
+          "label": "Discuss lead generation for your service business"
+        }
+      ],
+      "related_slugs": [
+        "roofing-ads-estimate-radius",
+        "google-ads-trades-australia"
+      ]
+    },
+    {
+      "slug": "uk-plumber-postcode-page-audit",
+      "title": "A Postcode Audit for UK Plumbers Planning Town Pages",
+      "description": "Use booked jobs, travel time and permission to show local work to decide which town page to write first.",
+      "summary": "Use booked jobs, travel time and permission to show local work to decide which town page to write first.",
+      "category": "Local SEO",
+      "markets": [
+        "United Kingdom"
+      ],
+      "published": "2026-12-11",
+      "modified": "2026-12-11",
+      "image": "/assets/blog/local-seo-service-businesses-uk.webp",
+      "image_alt": "Illustration of brick service shops on a folded street map beneath a lavender location pin",
+      "key_takeaways": [
+        "Build the evidence from the job diary",
+        "Choose between Bath and Keynsham",
+        "Check the page against what callers ask"
+      ],
+      "body_html": "<h2>Build the evidence from the job diary</h2><p>Pull a recent quarter of accepted and declined work. Group by town and service, keeping customer addresses out of the planning sheet. Record whether the crew can still offer that service there. Yesterday’s installation in a town does not establish that you offer emergency call-outs there tonight.</p><h2>Choose between Bath and Keynsham</h2><p>Take a fictional Bristol firm. It completed 14 Bath repairs, has permission to show two jobs and staffs the route on weekdays. A Bath repair page could explain the weekday coverage, common jobs and how callers book. In Keynsham the crew fitted two scheduled bathrooms and declined emergency calls. Add Keynsham to the bathroom installation coverage section first.</p><h2>Check the page against what callers ask</h2><p>After publication, count accepted Bath repairs and enquiries that dispatch must turn down. If out-of-hours calls rise, move staffed hours beside the phone button. The UK local SEO guide covers the wider town-page decision. For a review, prepare your Google Business Profile link, website and the towns you actually serve.</p>",
+      "faq": [
+        {
+          "question": "Is there a minimum job count for a town page?",
+          "answer": "Use the diary to decide whether you have distinct useful information and current coverage. The example numbers are a planning exercise, not a ranking threshold."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Local SEO for UK Service Businesses With Real Service Areas",
+          "url": "/blogs/local-seo-service-businesses-uk"
+        }
+      ],
+      "service_links": [
+        {
+          "href": "/markets/united-kingdom",
+          "label": "Request a Google Business Profile and website review"
+        }
+      ],
+      "related_slugs": [
+        "roofing-ads-estimate-radius",
+        "local-seo-service-businesses-uk"
+      ]
+    },
+    {
+      "slug": "white-label-ppc-monthly-report",
+      "title": "What Should an Agency Put in a White-Label PPC Report?",
+      "description": "Build a client-ready report that distinguishes paid work, open estimates and decisions the client needs to make.",
+      "summary": "Build a client-ready report that distinguishes paid work, open estimates and decisions the client needs to make.",
+      "category": "Agency partnerships",
+      "markets": [
+        "United Kingdom"
+      ],
+      "published": "2026-12-11",
+      "modified": "2026-12-11",
+      "image": "/assets/blog/qualified-leads-customer-acquisition-cost.webp",
+      "image_alt": "Illustration of customer tokens passing through a qualification filter beside a calculator",
+      "key_takeaways": [
+        "Start with the client’s buying decision",
+        "Write a paragraph an account lead can present",
+        "Make the decision and ownership explicit"
+      ],
+      "body_html": "<h2>Start with the client’s buying decision</h2><p>For a heating contractor, a short monthly report can answer three questions: what did we spend, which calls became work, and what needs the owner’s attention? Agree at kickoff whether the client counts a customer at booking, job completion or first paid invoice. Use the same definition every month.</p><h2>Write a paragraph an account lead can present</h2><p>Illustrative client copy: “This month £800 generated 16 qualified calls at £50 each. Dispatch booked five repairs and three estimate visits. Four repairs have paid invoices. One remains open. We will revisit the three estimates next month.” Add the reporting dates and explain which figures come from the ad account and which come from dispatch.</p><h2>Make the decision and ownership explicit</h2><p>If unanswered calls cluster on Saturdays, give the owner two options: staff the line or limit Saturday activity. The delivery partner prepares the evidence. Your agency approves the recommendation and sends the branded report to the client. Agree separately if the partner should attend the review call.</p>",
+      "faq": [
+        {
+          "question": "What belongs in the appendix?",
+          "answer": "Include attribution assumptions, definitions, pending estimates and outstanding questions. Put the recommendation and decision owner on the first page."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Qualified Leads and Customer Acquisition Cost for Service Businesses",
+          "url": "/blogs/qualified-leads-customer-acquisition-cost"
+        }
+      ],
+      "service_links": [
+        {
+          "href": "/white-label",
+          "label": "See sample reporting and agency partner roles"
+        }
+      ],
+      "related_slugs": [
+        "white-label-google-ads-account-handover",
+        "qualified-leads-customer-acquisition-cost"
+      ]
+    },
+    {
+      "slug": "white-label-google-ads-account-handover",
+      "title": "A White-Label Google Ads Handover for Agency Owners",
+      "description": "Set account ownership, communication and approval responsibilities before a delivery partner takes over a client campaign.",
+      "summary": "Set account ownership, communication and approval responsibilities before a delivery partner takes over a client campaign.",
+      "category": "Agency partnerships",
+      "markets": [
+        "Canada"
+      ],
+      "published": "2026-12-11",
+      "modified": "2026-12-11",
+      "image": "/assets/blog/choose-service-business-marketing-agency.webp",
+      "image_alt": "Illustration of two proposal checklists and a magnifying glass on a desk",
+      "key_takeaways": [
+        "Map ownership before the first change",
+        "Walk through a real approval scenario",
+        "Rehearse the final handover at kickoff"
+      ],
+      "body_html": "<h2>Map ownership before the first change</h2><p>List the client’s ad account, analytics property, website, call reporting and billing contact. For each, record the owner, who grants access and what the partner needs to do. Keep billing and client ownership explicit. Use named or partner access so one person can leave the engagement without interrupting everyone else.</p><h2>Walk through a real approval scenario</h2><p>Suppose a Canadian roofing client approves CA$3,000 per month. The delivery partner sees a promising estimate campaign and proposes another CA$400. The account lead records the reason and projected impact, gets the client’s decision and gives the partner a dated instruction. Until approval, the original budget remains the working limit.</p><h2>Rehearse the final handover at kickoff</h2><p>Agree which reports, conversion definitions, creative files and change notes the agency receives. Name the person who will remove partner access and the person who will check the next report still runs. Keep a short list of scheduled changes so the incoming manager can see what may happen after the handover.</p>",
+      "faq": [
+        {
+          "question": "Who replies when the client messages the delivery partner?",
+          "answer": "Use the communication route agreed at kickoff. In an agency-led arrangement the partner passes the question to the account lead, who owns the reply."
+        }
+      ],
+      "sources": [
+        {
+          "label": "How to Choose a Marketing Agency for Your Service Business",
+          "url": "/blogs/choose-service-business-marketing-agency"
+        }
+      ],
+      "service_links": [
+        {
+          "href": "/white-label",
+          "label": "See sample reporting and agency partner roles"
+        }
+      ],
+      "related_slugs": [
+        "white-label-ppc-monthly-report",
+        "choose-service-business-marketing-agency"
+      ]
+    }
+  ]
+}

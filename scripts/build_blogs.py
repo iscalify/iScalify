@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://iscalify.com"
 VERSION = "20261126-content5"
 ARROW = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10" /></svg>'
-ARTICLE_FILES = ("blogs-markets.json", "blogs-growth.json", "blogs-existing.json")
+ARTICLE_FILES = ("blogs-service-industries.json", "blogs-markets.json", "blogs-growth.json", "blogs-existing.json")
 FEATURED = "google-ads-vs-meta-ads-service-businesses"
 LANGUAGES = {"United States": "en-US", "United Kingdom": "en-GB", "Canada": "en-CA", "Australia": "en-AU", "India": "en-IN"}
 
@@ -102,7 +102,7 @@ def page(title, description, path, body, schema, *, article=None, index=False):
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261126-s" sizes="180x180" />
   <link rel="canonical" href="{e(canonical)}" />
   <meta property="og:type" content="{"article" if article else "website"}" />
-  <meta property="og:site_name" content="Iscalify" />
+  <meta property="og:site_name" content="iScalify" />
   <meta property="og:url" content="{e(canonical)}" />
   <meta property="og:title" content="{e(title)}" />
   <meta property="og:description" content="{e(description)}" />
@@ -115,6 +115,9 @@ def page(title, description, path, body, schema, *, article=None, index=False):
   <meta name="twitter:description" content="{e(description)}" />
   <meta name="twitter:image" content="{e(BASE + cover["image"])}" />
   <meta name="twitter:image:alt" content="{e(cover["image_alt"])}" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700;1,900&amp;display=swap">
   <link rel="stylesheet" href="/styles.css?v=20261210-analytics" />
   <link rel="stylesheet" href="/blogs.css?v={VERSION}" />
   <script type="application/ld+json">{structured(schema)}</script>
@@ -126,7 +129,7 @@ def page(title, description, path, body, schema, *, article=None, index=False):
 {body}
   </main>
   {footer}
-  <a href="https://wa.me/message/5R6USAIPGQ3ZG1" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with Iscalify on WhatsApp"><span aria-hidden="true">💬</span></a>
+  <a href="https://wa.me/message/5R6USAIPGQ3ZG1" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with iScalify on WhatsApp"><span aria-hidden="true">💬</span></a>
   <script src="/global.js?v=20261210-analytics" defer></script>{index_script}
 </body>
 </html>
@@ -191,11 +194,11 @@ def render_index():
       </div></div>
     </section>'''
     schema = {"@context": "https://schema.org", "@graph": [
-        {"@type": ["CollectionPage", "Blog"], "@id": BASE + "/blogs#webpage", "url": BASE + "/blogs", "name": "Iscalify Blogs", "description": "Practical guides to service business marketing, advertising and lead quality", "inLanguage": "en", "isPartOf": {"@id": BASE + "/#website"}, "publisher": {"@id": BASE + "/#organization"}, "mainEntity": {"@id": BASE + "/blogs#guides"}},
+        {"@type": ["CollectionPage", "Blog"], "@id": BASE + "/blogs#webpage", "url": BASE + "/blogs", "name": "iScalify Blogs", "description": "Practical guides to service business marketing, advertising and lead quality", "inLanguage": "en", "isPartOf": {"@id": BASE + "/#website"}, "publisher": {"@id": BASE + "/#organization"}, "mainEntity": {"@id": BASE + "/blogs#guides"}},
         {"@type": "ItemList", "@id": BASE + "/blogs#guides", "numberOfItems": len(ARTICLES), "itemListElement": [{"@type": "ListItem", "position": number, "name": article["title"], "url": BASE + "/blogs/" + article["slug"]} for number, article in enumerate(ARTICLES, 1)]},
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"}, {"@type": "ListItem", "position": 2, "name": "Blogs", "item": BASE + "/blogs"}]}
     ]}
-    return page("Blogs on Service Business Marketing | Iscalify", "Explore Iscalify guides to Google Ads, Meta Ads, local SEO, landing pages and lead quality for service businesses in the US, UK, Canada, Australia and India.", "/blogs", body, schema, index=True)
+    return page("Blogs on Service Business Marketing | iScalify", "Explore iScalify guides to Google Ads, Meta Ads, local SEO, landing pages and lead quality for service businesses in the US, UK, Canada, Australia and India.", "/blogs", body, schema, index=True)
 
 
 def prepare_body(body):
@@ -238,7 +241,7 @@ def render_article(article):
           <nav class="journal-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blogs">Blogs</a></li><li aria-current="page">{e(article["category"])}</li></ol></nav>
           <p class="journal-overline">{e(article["category"])} · {e("All markets" if article["markets"] == ["International"] else " · ".join(article["markets"]))}</p>
           <h1 class="journal-article-title">{e(article["title"])}</h1>
-          <div class="journal-article-meta"><span>By the <a href="/about" rel="author">Iscalify team</a></span><span>Updated <time datetime="{article["modified"]}">{human_date(article["modified"])}</time></span><span>{read_minutes(article)} min read</span></div>
+          <div class="journal-article-meta"><span>By the <a href="/about" rel="author">iScalify team</a></span><span>Updated <time datetime="{article["modified"]}">{human_date(article["modified"])}</time></span><span>{read_minutes(article)} min read</span></div>
           <p class="journal-article-deck">{e(no_terminal_stop(article["summary"]))}</p>
           <figure class="journal-cover">{image_html(article, hero=True, sizes="(max-width: 1440px) 100vw, 1280px")}<figcaption>Concept illustration for this guide</figcaption></figure>
         </div>
@@ -247,7 +250,7 @@ def render_article(article):
         <div class="container journal-article-layout">
           <aside class="journal-sidebar">
             <nav class="journal-toc" aria-labelledby="toc-heading"><h2 id="toc-heading">In this guide</h2><ol>{toc}</ol></nav>
-            <div class="journal-sidebar-cta"><h2>Make the next move clearer</h2><p>Discuss your service, market and current marketing setup</p><a class="journal-button" href="/contact">Talk to Iscalify {ARROW}</a></div>
+            <div class="journal-sidebar-cta"><h2>Make the next move clearer</h2><p>Discuss your service, market and current marketing setup</p><a class="journal-button" href="/contact">Talk to iScalify {ARROW}</a></div>
           </aside>
           <div class="journal-prose">
             <section class="journal-takeaways" aria-labelledby="key-takeaways"><h2 id="key-takeaways">Key takeaways</h2><ul>{takeaways}</ul></section>
@@ -259,17 +262,17 @@ def render_article(article):
             <h2 id="sources">Sources and further reading</h2>
             <ul class="journal-sources">{sources}</ul>
             <p class="journal-editorial-note">Examples and planning frameworks are illustrative. Use your own customer and cost data when making decisions, and check the linked platform documentation as features change.</p>
-            <section class="journal-article-cta" aria-labelledby="article-cta"><h2 id="article-cta">Plan your next practical step</h2><p>Share your website, services and target market with the Iscalify team</p><div class="journal-actions"><a href="/contact" class="journal-button">Book a strategy call {ARROW}</a><a href="/blogs" class="journal-button journal-button-secondary">Browse all Blogs</a></div></section>
+            <section class="journal-article-cta" aria-labelledby="article-cta"><h2 id="article-cta">Plan your next practical step</h2><p>Share your website, services and target market with the iScalify team</p><div class="journal-actions"><a href="/contact" class="journal-button">Book a strategy call {ARROW}</a><a href="/blogs" class="journal-button journal-button-secondary">Browse all Blogs</a></div></section>
           </div>
         </div>
       </section>
     </article>
     <section class="journal-section journal-related" aria-labelledby="related-heading"><div class="container"><h2 class="journal-section-title" id="related-heading">Keep <span>exploring</span></h2><div class="journal-grid">{related}</div></div></section>'''
     schema = {"@context": "https://schema.org", "@graph": [
-        {"@type": "BlogPosting", "@id": url + "#article", "url": url, "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "headline": article["title"], "description": article["description"], "image": {"@type": "ImageObject", "url": BASE + article["image"], "width": 1280, "height": 720}, "datePublished": article["published"], "dateModified": article["modified"], "author": {"@type": "Organization", "@id": BASE + "/#organization", "name": "Iscalify", "url": BASE + "/about"}, "publisher": {"@id": BASE + "/#organization", "@type": "Organization", "name": "Iscalify", "url": BASE + "/"}, "isPartOf": {"@id": BASE + "/blogs#webpage"}, "articleSection": article["category"], "inLanguage": LANGUAGES.get(article["markets"][0], "en")},
+        {"@type": "BlogPosting", "@id": url + "#article", "url": url, "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "headline": article["title"], "description": article["description"], "image": {"@type": "ImageObject", "url": BASE + article["image"], "width": 1280, "height": 720}, "datePublished": article["published"], "dateModified": article["modified"], "author": {"@type": "Organization", "@id": BASE + "/#organization", "name": "iScalify", "url": BASE + "/about"}, "publisher": {"@id": BASE + "/#organization", "@type": "Organization", "name": "iScalify", "url": BASE + "/"}, "isPartOf": {"@id": BASE + "/blogs#webpage"}, "articleSection": article["category"], "inLanguage": LANGUAGES.get(article["markets"][0], "en")},
         {"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"}, {"@type": "ListItem", "position": 2, "name": "Blogs", "item": BASE + "/blogs"}, {"@type": "ListItem", "position": 3, "name": article["title"], "item": url}]}
     ]}
-    return page(article["title"] + " | Iscalify", article["description"], "/blogs/" + article["slug"], body, schema, article=article)
+    return page(article["title"] + " | iScalify", article["description"], "/blogs/" + article["slug"], body, schema, article=article)
 
 
 def load_articles():
