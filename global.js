@@ -225,7 +225,7 @@ document.querySelectorAll('.stagger-children').forEach(parent => {
 
     const tag = document.createElement('script');
     tag.async = true;
-    tag.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(measurementId);
+    tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(measurementId);
     tag.dataset.iscalifyGa4 = measurementId;
     document.head.appendChild(tag);
   }
@@ -299,7 +299,7 @@ document.querySelectorAll('.stagger-children').forEach(parent => {
     banner.appendChild(title);
     banner.appendChild(copy);
     banner.appendChild(actions);
-    document.body.appendChild(banner);
+    footer.appendChild(banner);
   }
 
   const footer = document.querySelector('footer .footer-bottom') || document.querySelector('footer');
@@ -315,7 +315,5 @@ document.querySelectorAll('.stagger-children').forEach(parent => {
   const choice = storedChoice();
   if (choice === 'granted') {
     enableAnalytics();
-  } else if (choice !== 'denied') {
-    openConsentBanner();
   }
 })();

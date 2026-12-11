@@ -2186,11 +2186,9 @@ footer {
 
 /* Privacy-conscious analytics consent UI — only shown without a saved choice */
 .iscalify-consent-banner {
-  position: fixed;
-  z-index: 11000;
-  bottom: 18px;
-  left: 18px;
-  width: min(490px, calc(100vw - 36px));
+  position: static;
+  flex-basis: 100%;
+  width: min(490px, 100%);
   border: 1px solid rgba(184, 190, 254, 0.35);
   border-radius: 12px;
   padding: 18px;

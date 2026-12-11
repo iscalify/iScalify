@@ -115,7 +115,7 @@ def page(title, description, path, body, schema, *, article=None, index=False):
   <meta name="twitter:description" content="{e(description)}" />
   <meta name="twitter:image" content="{e(BASE + cover["image"])}" />
   <meta name="twitter:image:alt" content="{e(cover["image_alt"])}" />
-  <link rel="stylesheet" href="/styles.css?v={VERSION}" />
+  <link rel="stylesheet" href="/styles.css?v=20261210-analytics" />
   <link rel="stylesheet" href="/blogs.css?v={VERSION}" />
   <script type="application/ld+json">{structured(schema)}</script>
 </head>
@@ -127,7 +127,7 @@ def page(title, description, path, body, schema, *, article=None, index=False):
   </main>
   {footer}
   <a href="https://wa.me/message/5R6USAIPGQ3ZG1" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with Iscalify on WhatsApp"><span aria-hidden="true">💬</span></a>
-  <script src="/global.js?v={VERSION}" defer></script>{index_script}
+  <script src="/global.js?v=20261210-analytics" defer></script>{index_script}
 </body>
 </html>
 '''

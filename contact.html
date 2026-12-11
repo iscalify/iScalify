@@ -25,7 +25,7 @@
       <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700;1,900&amp;display=swap">
-  <link rel="stylesheet" href="styles.css?v=20261126-perf1">
+  <link rel="stylesheet" href="styles.css?v=20261210-analytics">
     <style>
         /* Contact-specific overrides */
         .phone-field-row { display:grid; grid-template-columns: minmax(120px, 0.8fr) minmax(0, 1.5fr); gap: 10px; }
@@ -334,9 +334,10 @@
         <div class="contact-right">
             <div class="reveal">
                 <div class="section-overline accent" style="margin-bottom:32px">Send Us a Message</div>
-                <form id="contact-form" action="https://formsubmit.co/iscalify@gmail.com" method="POST" style="max-width:560px">
-                    <input type="hidden" name="_subject" value="New Lead Submission - Iscalify Website">
-                    <input type="hidden" name="_captcha" value="false">
+                <form id="contact-form" name="website-enquiry" data-netlify="true" netlify-honeypot="bot-field" method="POST" style="max-width:560px">
+                    <input type="hidden" name="form-name" value="website-enquiry">
+                    <input type="hidden" name="subject" value="New website enquiry | iScalify">
+                    <p hidden><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
                     <div class="form-row" style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
                         <div class="form-group">
                             <label for="contact-name" class="form-label dark-label" style="color:var(--grey-400)">Full Name *</label>
@@ -380,7 +381,7 @@
                                     <option value="+20">🇪🇬 +20 Egypt</option>
                                     <option value="other">Other code</option>
                                 </select>
-                                <input type="tel" id="contact-phone" name="Phone Number" autocomplete="tel-national" inputmode="tel" class="form-input" placeholder="Your phone number" minlength="5" maxlength="20" pattern="[0-9() .-]{5,20}" title="Use 5–20 digits and phone separators without the country code" required
+                                <input type="tel" id="contact-phone" name="Phone Number" autocomplete="tel-national" inputmode="tel" class="form-input" placeholder="Your phone number" minlength="5" maxlength="20" pattern="[0-9\(\) .\-]{5,20}" title="Use 5–20 digits and phone separators without the country code" required
                                     style="background:rgba(255,255,255,0.04);border-color:rgba(255,255,255,0.1);color:var(--white)">
                             </div>
                             <div id="contact-other-code-wrap" style="display:none;margin-top:10px">
@@ -393,7 +394,7 @@
                     </div>
                     <div class="form-group">
                         <label for="contact-email" class="form-label dark-label" style="color:var(--grey-400)">Email Address *</label>
-                        <input type="email" id="contact-email" name="Email" autocomplete="email" class="form-input" placeholder="you@company.com" required
+                        <input type="email" id="contact-email" name="email" autocomplete="email" class="form-input" placeholder="you@company.com" required
                             style="background:rgba(255,255,255,0.04);border-color:rgba(255,255,255,0.1);color:var(--white)">
                     </div>
                     <div class="form-group">
@@ -403,7 +404,7 @@
                     </div>
                     <div class="form-group">
                         <label for="contact-website" class="form-label dark-label" style="color:var(--grey-400)">Business Website *</label>
-                        <input type="url" id="contact-website" name="Website" autocomplete="url" class="form-input" placeholder="https://yourcompany.com" required
+                        <input type="text" inputmode="url" id="contact-website" name="Website" autocomplete="url" class="form-input" placeholder="yourcompany.com" required
                             style="background:rgba(255,255,255,0.04);border-color:rgba(255,255,255,0.1);color:var(--white)">
                     </div>
                     <div class="form-group">
@@ -447,6 +448,7 @@
                         style="width:100%;justify-content:center;font-size:1rem">Submit & Get Free Audit →</button>
                     <p style="font-size:0.78rem;color:var(--grey-mid);margin-top:12px;text-align:center">We'll reply
                         within 2 hours during business hours.</p>
+                    <p id="delivery-error" role="alert" hidden>We couldn’t confirm receipt. Your details are still here. Try again or <a href="mailto:iscalify@gmail.com" style="color:inherit;text-decoration:underline">email iScalify directly</a>.</p>
                 </form>
                 <div id="form-success" style="display:none;text-align:center;padding:48px 0">
                     <div style="font-size:2.5rem;margin-bottom:16px">✅</div>
@@ -565,7 +567,7 @@
   </footer>
 
     <a href="https://wa.me/message/5R6USAIPGQ3ZG1" class="whatsapp-float" target="_blank">💬</a>
-    <script src="/global.js?v=20261126-perf1"></script>
+    <script src="/global.js?v=20261210-analytics"></script>
     <script>
         function toggleFaq(btn) {
             const answer = btn.nextElementSibling;
@@ -587,10 +589,24 @@
         }
         callingCode.addEventListener('change', syncCallingCode);
         syncCallingCode();
+        const website = document.getElementById('contact-website');
+        website.addEventListener('input', () => website.setCustomValidity(''));
         document.getElementById('contact-form')?.addEventListener('submit', async function(e) {
             e.preventDefault();
             const form = e.target;
             if (form.dataset.sending === 'true') return;
+            try {
+                const value = website.value.trim();
+                const url = new URL(/^[a-z][a-z0-9+.-]*:/i.test(value) ? value : 'https://' + value);
+                if (!['http:', 'https:'].includes(url.protocol) || !url.hostname.includes('.') || url.username || url.password) throw new Error();
+                website.value = url.href;
+            } catch {
+                website.setCustomValidity('Enter a website such as yourcompany.com');
+                website.reportValidity();
+                return;
+            }
+            const error = document.getElementById('delivery-error');
+            error.hidden = true;
             form.dataset.sending = 'true';
             const code = callingCode.value === 'other' ? otherCodeInput.value.trim() : callingCode.value;
             document.getElementById('contact-full-phone').value = code + ' ' + document.getElementById('contact-phone').value.trim();
@@ -599,22 +615,26 @@
             btn.disabled = true;
             btn.textContent = 'Sending Lead...';
 
+            const controller = new AbortController();
+            const timeout = setTimeout(() => controller.abort(), 20000);
             try {
-                const formData = new FormData(form);
-                const response = await fetch('https://formsubmit.co/ajax/iscalify@gmail.com', {
+                const response = await fetch('/contact', {
                     method: 'POST',
-                    body: formData,
-                    headers: { 'Accept': 'application/json' }
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: new URLSearchParams(new FormData(form)).toString(),
+                    signal: controller.signal
                 });
-                if (response.ok) {
-                    form.style.display = 'none';
-                    document.getElementById('form-success').style.display = 'block';
-                    window.iscalifyTrackLeadEvent?.('generate_lead', { lead_source: 'website_contact_form' });
-                } else {
-                    form.submit();
-                }
-            } catch (err) {
-                form.submit();
+                if (!response.ok) throw new Error('Submission failed');
+                form.style.display = 'none';
+                document.getElementById('form-success').style.display = 'block';
+                window.iscalifyTrackLeadEvent?.('generate_lead', { lead_source: 'website_contact_form' });
+            } catch {
+                error.hidden = false;
+            } finally {
+                clearTimeout(timeout);
+                delete form.dataset.sending;
+                btn.disabled = false;
+                btn.textContent = originalText;
             }
         });
     </script>
